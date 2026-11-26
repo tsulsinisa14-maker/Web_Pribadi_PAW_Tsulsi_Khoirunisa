@@ -10,6 +10,9 @@
     <meta property="og:image" content="image/foto_Tsulsi_khoirunisa.jpg">
 
     <title>PAW | Tsulsi Khoirunisa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
         * {
@@ -268,9 +271,40 @@
         <div class="main-content">
             <section id="profil" aria-labelledby="profil-heading">
                 <h2 id="profil-heading">Tentang Saya</h2>
-                <p>Halo! Saya <strong>Tsulsi Khoirunisa</strong>, mahasiswa Program Studi Teknik Informatika di UIN Sunan Gunung Djati Bandung.</p>
+                <p class="lead">Halo! Saya <strong>Tsulsi Khoirunisa</strong>, mahasiswa Program Studi Teknik Informatika di UIN Sunan Gunung Djati Bandung.</p>
                 <p>Website ini dibuat sebagai dokumentasi perjalanan belajar dan tempat pengumpulan tugas selama mengikuti mata kuliah <strong>Pengembangan Aplikasi Web</strong>.</p>
-                <p>Kunjungi <a href="https://uinsgd.ac.id" target="_blank" rel="noopener noreferrer">Website Universitas</a> untuk informasi resmi mengenai kampus kami.</p>
+
+                <h3 class="sub">Yang sedang saya pelajari</h3>
+                <ul class="chips" aria-label="Teknologi yang dipelajari">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>TypeScript</li>
+                    <li>React</li>
+                    <li>Vite</li>
+                    <li>Git &amp; GitHub</li>
+                </ul>
+
+                <h3 class="sub">Proyek</h3>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <span class="project-tag">Pertemuan 6</span>
+                        <h4>Daftar Tugas Kuliah</h4>
+                        <p>Aplikasi pengelola tugas kuliah dengan TypeScript dan Vite: tambah, edit, hapus, dan status tugas.</p>
+                        <div class="project-links">
+                            <a href="#tugas" class="btn-link primary">Buka aplikasi</a>
+                            <a href="https://github.com/tsulsinisa14-maker/Web_Pribadi_PAW_Tsulsi_Khoirunisa" target="_blank" rel="noopener noreferrer" class="btn-link">Lihat kode</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <span class="project-tag">Pertemuan 7</span>
+                        <h4>Ruang Seduh</h4>
+                        <p>Katalog kedai kopi dengan React: cari, filter, urutkan, keranjang, dan checkout.</p>
+                        <div class="project-links">
+                            <a href="https://ruangseduh-two.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-link primary">Buka aplikasi</a>
+                            <a href="https://github.com/tsulsinisa14-maker/katalog-kopi-react" target="_blank" rel="noopener noreferrer" class="btn-link">Lihat kode</a>
+                        </div>
+                    </article>
+                </div>
             </section>
 
             <section id="tugas" aria-labelledby="tugas-heading">
