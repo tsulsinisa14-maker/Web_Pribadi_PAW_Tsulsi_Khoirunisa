@@ -1,13 +1,23 @@
-const PAGE_IDS = ['profil', 'tugas', 'matakuliah', 'dokumentasi'] as const;
+// ===== Navigasi antar "halaman" tanpa reload =====
+// Union type dari id section yang boleh tampil.
+const PAGE_IDS = ['profil', 'tugas', 'matakuliah', 'penjelasan'] as const;
 type PageId = (typeof PAGE_IDS)[number];
 
 function isPageId(value: string): value is PageId {
   return (PAGE_IDS as readonly string[]).includes(value);
 }
 
+function currentHash(): string {
+  return window.location.hash.replace('#', '');
+}
+
 function currentPage(): PageId {
-  const hash: string = window.location.hash.replace('#', '');
-  return isPageId(hash) ? hash : 'profil';
+  const hash: string = currentHash();
+  if (isPageId(hash)) return hash;
+
+  // Alamat seperti #penjelasan-p6 tetap membuka halaman "penjelasan"
+  const base: string = hash.split('-')[0];
+  return isPageId(base) ? base : 'profil';
 }
 
 function showPage(): void {
@@ -25,7 +35,14 @@ function showPage(): void {
     else link.removeAttribute('aria-current');
   });
 
-  window.scrollTo({ top: 0 });
+  // Kalau alamatnya menunjuk bagian tertentu (misalnya #penjelasan-p7), gulir ke sana
+  const hash: string = currentHash();
+  const target: HTMLElement | null = hash && hash !== active ? document.getElementById(hash) : null;
+  if (target) {
+    target.scrollIntoView({ block: 'start' });
+  } else {
+    window.scrollTo({ top: 0 });
+  }
 }
 
 export function initPages(): void {

@@ -247,3 +247,44 @@ body footer { color: var(--muted); }
   .btn-link { padding: 8px 8px; font-size: 12px; }
   .project-links { gap: 5px; }
 }
+
+/* ===== Tombol Penjelasan di kartu proyek ===== */
+.btn-link.explain {
+  display: block;
+  margin-top: 8px;
+  background: #f0fdfa;
+  border-color: rgba(15, 118, 110, 0.25);
+  color: var(--accent-dark);
+}
+.btn-link.explain:hover { background: #ccfbf1; }
+
+/* ===== Halaman Penjelasan ===== */
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
+.jump a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.jump a:hover { background: #99f6e4; }
+
+.penjelasan-item { scroll-margin-top: 180px; padding: 24px 0 8px; border-top: 1px solid var(--line); }
+.jump + .penjelasan-item { border-top: 0; }
+body .penjelasan-item h3 { margin: 0 0 4px; font-size: 20px; }
+.item-sub { margin: 0 0 12px; font-size: 14px; color: var(--accent); font-weight: 600; }
+body .penjelasan-item h4 { margin: 20px 0 6px; font-size: 16px; color: var(--accent-dark); }
+.penjelasan-item p { line-height: 1.7; }
+.penjelasan-item pre {
+  margin: 12px 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  border-radius: 10px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.penjelasan-item pre code { background: none; padding: 0; color: inherit; }
